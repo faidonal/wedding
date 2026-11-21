@@ -155,15 +155,24 @@ textarea:focus-visible {
   justify-content: space-between;
   gap: var(--space-2);
 }
+/* The logo, drawn in the buttons' lime */
 .nav-mark {
   display: inline-flex;
   align-items: center;
   min-height: var(--tap);
-  font-family: var(--brand);
-  font-size: var(--text-md);
-  color: var(--color-on-dark);
+  color: var(--color-accent);
   text-decoration: none;
   transition: color var(--dur-base) ease;
+}
+/* Once the bar turns light, the logo switches to dark green so it stays clear */
+.nav.scrolled .nav-mark,
+.nav.menu-open .nav-mark {
+  color: var(--color-text-accent);
+}
+.nav-mark svg {
+  display: block;
+  height: 44px;
+  width: auto;
 }
 .nav-links {
   display: flex;
@@ -177,8 +186,6 @@ textarea:focus-visible {
   color: var(--color-on-dark);
   transition: color var(--dur-base) ease;
 }
-.nav.scrolled .nav-mark,
-.nav.menu-open .nav-mark,
 .nav.scrolled .nav-links a {
   color: var(--color-text);
 }
@@ -916,10 +923,11 @@ footer {
   background: var(--color-surface);
 }
 footer .monogram {
-  margin-bottom: var(--space-2);
-  font-family: var(--brand);
-  font-style: italic;
-  font-size: var(--text-lg);
+  display: block;
+  height: 64px;
+  width: auto;
+  margin: 0 auto var(--space-4);
+  color: var(--color-text-accent);
 }
 footer p {
   font-size: var(--text-sm);
