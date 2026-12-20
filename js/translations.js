@@ -59,7 +59,7 @@ window.I18N = {
     "details.kids.p1":
       "Vi firar med nära vänner och familj, så inbjudningarna är personliga och gäller bara dem som står på dem.",
     "details.kids.p2":
-      "Vi älskar era barn och kommer att sakna dem, men dagen är bara för vuxna.",
+      "Vi kommer att sakna era barn, men dagen är bara för vuxna.",
 
     "prog.h": "Själva dagen …",
 
@@ -144,7 +144,7 @@ window.I18N = {
     "rsvp.deadline": "Sista svarsdag: 1 mars 2027",
 
     "form.names": "Namn",
-    "form.namesPh": "t.ex. Kirsten McGwoan och Faidon Filipsson",
+    "form.namesPh": "t.ex. Kirsten McGowan och Faidon Filipsson",
     "form.attending": "Kommer ni?",
     "form.yes": "Ja!",
     "form.no": "Tyvärr, vi kan inte komma",
@@ -303,7 +303,7 @@ window.I18N = {
     "rsvp.deadline": "Προθεσμία απάντησης: 1 Μαρτίου 2027",
 
     "form.names": "Όνομα/ονόματα",
-    "form.namesPh": "π.χ. Kirsten McGwoan και Faidon Filipsson",
+    "form.namesPh": "π.χ. Kirsten McGowan και Faidon Filipsson",
     "form.attending": "Θα έρθετε;",
     "form.yes": "Ναι!",
     "form.no": "Δυστυχώς δεν μπορούμε",
@@ -462,7 +462,7 @@ window.I18N = {
     "rsvp.deadline": "Fecha límite para confirmar: 1 de marzo de 2027",
 
     "form.names": "Nombre(s)",
-    "form.namesPh": "p. ej., Kirsten McGwoan y Faidon Filipsson",
+    "form.namesPh": "p. ej., Kirsten McGowan y Faidon Filipsson",
     "form.attending": "¿Asistirán?",
     "form.yes": "¡Sí!",
     "form.no": "Lo sentimos, no podremos ir",

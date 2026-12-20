@@ -848,6 +848,11 @@ fieldset.field legend {
 .field textarea::placeholder {
   color: var(--field-placeholder);
 }
+/* A placeholder too long for a narrow field ends in "…" instead of being
+   cut off mid-word */
+.field input {
+  text-overflow: ellipsis;
+}
 /* The browser's own arrow ignores the field's padding and styling, so draw
    a matching chevron (Lucide chevron-down, stroked in --green-100). */
 .field select {

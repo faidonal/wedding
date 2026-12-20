@@ -10,6 +10,7 @@
 - `js/translations.source.json` — the English each translation was written from
 - `scripts/i18n.mjs` — reports English wording the translations haven't caught up with
 - `scripts/layout-check.js` — browser check that every language fits at a given width
+- `scripts/rsvp-apps-script.gs` — the Google Apps Script that saves RSVPs to the sheet (paste it into the sheet's Apps Script editor)
 - `images/` — local site imagery
 
 The site remains plain HTML/CSS/JavaScript, so it works directly with GitHub Pages and requires no build step.
