@@ -2,16 +2,17 @@
   Google Apps Script for the RSVP form on the wedding site.
 
   The site posts these fields (js/main.js sends the form as it is):
-    names, attending, travel, accommodation, dietary, message
+    names, attending, travel, accommodation, dietary, speech, message
   Answers are always in English, whatever language the guest reads the
   site in, so the sheet stays easy to sort.
 
   Each RSVP is one new row, in this column order:
     A date · B names · C attending · D accommodation · E dietary ·
-    F message · G travel
-  "travel" (Car / Train) is last so rows saved before it was added keep
-  their columns; those rows just have column G empty. If the sheet has a
-  heading row, add "Travel" as the heading of column G.
+    F message · G travel · H speech
+  "travel" (Car / Train) and "speech" (Yes / No) are last so rows saved
+  before they were added keep their columns; those rows just have the new
+  columns empty. If the sheet has a heading row, add "Travel" as the
+  heading of column G and "Speech" as the heading of column H.
 
   Install or update:
     1. Open the RSVP Google Sheet, then Extensions > Apps Script.
@@ -39,6 +40,7 @@ function doPost(e) {
       p.dietary || "",
       p.message || "",
       p.travel || "",
+      p.speech || "",
     ]);
 
     return ContentService

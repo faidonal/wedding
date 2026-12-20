@@ -35,7 +35,7 @@ window.I18N = {
 
     "overview.dateLabel": "Datum",
     "overview.date": "29 maj 2027",
-    "overview.dateSub": "Ankomst från kl. 13.00",
+    "overview.dateSub": "Ankomst senast kl. 13.00",
     "overview.whereLabel": "Plats",
     "overview.dressLabel": "Klädkod",
     "overview.dress": "Kavaj, lantlig stil",
@@ -120,6 +120,9 @@ window.I18N = {
     "faq.7.q": "Får jag fotografera under vigseln?",
     "faq.7.a":
       "Vi har en fotograf och vill gärna att ni är närvarande och inte bakom en skärm, så inga mobiler eller bilder förrän på kvällen, tack.",
+    "faq.9.q": "Får man hålla tal?",
+    "faq.9.a":
+      "Det är svensk tradition att vem som helst får hålla tal. Om ni vill det, ange det i OSA-formuläret så sätter vi er i kontakt med vår toastmaster.",
     "faq.8.q": "När ska jag svara senast?",
     "faq.8.a": "Svara senast 1 mars 2027 via formuläret längst ner.",
 
@@ -157,6 +160,9 @@ window.I18N = {
     "form.acc3": "Åker tillbaka till London",
     "form.diet": "Specialkost eller allergier",
     "form.dietPh": "Skriv ”inga” om ni inte har några",
+    "form.speech": "Vill ni hålla tal?",
+    "form.speechYes": "Ja",
+    "form.speechNo": "Nej",
     "form.message": "Hälsning till oss",
     "form.optional": "(valfritt)",
     "form.messagePh": "Skriv en hälsning",
@@ -190,7 +196,7 @@ window.I18N = {
 
     "overview.dateLabel": "Ημερομηνία",
     "overview.date": "29 Μαΐου 2027",
-    "overview.dateSub": "Άφιξη από τις 13:00",
+    "overview.dateSub": "Άφιξη έως τις 13:00",
     "overview.whereLabel": "Τοποθεσία",
     "overview.dressLabel": "Ενδυμασία",
     "overview.dress": "Κομψό εξοχικό ντύσιμο",
@@ -278,6 +284,9 @@ window.I18N = {
     "faq.7.q": "Μπορώ να βγάζω φωτογραφίες στην τελετή;",
     "faq.7.a":
       "Θα υπάρχει φωτογράφος και θα θέλαμε να είστε παρόντες κι όχι πίσω από μια οθόνη, γι’ αυτό παρακαλούμε χωρίς κινητά και φωτογραφίες μέχρι το βράδυ.",
+    "faq.9.q": "Μπορώ να βγάλω λόγο;",
+    "faq.9.a":
+      "Στη Σουηδία είναι παράδοση να μπορεί όποιος θέλει να βγάλει λόγο. Αν θέλετε, σημειώστε το στη φόρμα απάντησης και θα σας φέρουμε σε επαφή με τον τελετάρχη μας.",
     "faq.8.q": "Έως πότε πρέπει να απαντήσω;",
     "faq.8.a":
       "Παρακαλούμε απαντήστε έως την 1η Μαρτίου 2027 μέσω της φόρμας στο κάτω μέρος της σελίδας.",
@@ -316,6 +325,9 @@ window.I18N = {
     "form.acc3": "Θα επιστρέψουμε στο Λονδίνο",
     "form.diet": "Διατροφικοί περιορισμοί",
     "form.dietPh": "Γράψτε «κανένας» αν δεν υπάρχουν",
+    "form.speech": "Θέλετε να βγάλετε λόγο;",
+    "form.speechYes": "Ναι",
+    "form.speechNo": "Όχι",
     "form.message": "Μήνυμα για εμάς",
     "form.optional": "(προαιρετικό)",
     "form.messagePh": "Γράψτε μας ένα μήνυμα",
@@ -348,7 +360,7 @@ window.I18N = {
 
     "overview.dateLabel": "Fecha",
     "overview.date": "29 de mayo de 2027",
-    "overview.dateSub": "Llegada a partir de la 1:00 p. m.",
+    "overview.dateSub": "Llegada a más tardar a la 1:00 p. m.",
     "overview.whereLabel": "Lugar",
     "overview.dressLabel": "Código de vestimenta",
     "overview.dress": "Formal campestre",
@@ -437,6 +449,9 @@ window.I18N = {
     "faq.7.q": "¿Puedo tomar fotos durante la ceremonia?",
     "faq.7.a":
       "Tendremos fotógrafo y nos encantaría que estén presentes y no detrás de una pantalla, así que por favor nada de celulares ni fotos hasta la noche.",
+    "faq.9.q": "¿Puedo dar un discurso?",
+    "faq.9.a":
+      "En Suecia es tradición que cualquiera pueda dar un discurso. Si les gustaría, indíquenlo en el formulario de confirmación y los pondremos en contacto con nuestro maestro de ceremonias.",
     "faq.8.q": "¿Cuándo es la fecha límite para confirmar?",
     "faq.8.a":
       "Por favor confirmen antes del 1 de marzo de 2027 con el formulario al final de la página.",
@@ -475,6 +490,9 @@ window.I18N = {
     "form.acc3": "Regreso a Londres",
     "form.diet": "Restricciones alimentarias",
     "form.dietPh": "Escriban “ninguna” si no tienen",
+    "form.speech": "¿Les gustaría dar un discurso?",
+    "form.speechYes": "Sí",
+    "form.speechNo": "No",
     "form.message": "¿Algún mensaje para nosotros?",
     "form.optional": "(opcional)",
     "form.messagePh": "Escríbannos un mensaje",

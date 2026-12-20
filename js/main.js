@@ -204,14 +204,16 @@
   var attendingFields = document.getElementById("attendingFields");
   var accommodation = document.getElementById("faccommodation");
   var dietary = document.getElementById("fdiet");
-  var travelOptions = form.querySelectorAll('input[name="travel"]');
+  var requiredChoices = form.querySelectorAll(
+    'input[name="travel"], input[name="speech"]'
+  );
 
   function updateAttendance(value) {
     var attending = value !== DECLINE;
     attendingFields.hidden = !attending;
     accommodation.required = attending;
     dietary.required = attending;
-    travelOptions.forEach(function (option) {
+    requiredChoices.forEach(function (option) {
       option.required = attending;
     });
   }
