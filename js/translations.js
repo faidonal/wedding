@@ -62,10 +62,8 @@ window.I18N = {
       "Vi kommer att sakna era barn, men dagen är bara för vuxna.",
 
     "prog.h": "Själva dagen …",
-
-    "gallery.alt4":
+    "prog.photoAlt":
       "Kirsten och Faidon kramas utanför ett hus med hängande blommor",
-
     "prog.1.time": "13.00",
     "prog.1.h": "Ankomst",
     "prog.1.p": "Det blir dryck och musik innan vigseln börjar.",
@@ -132,11 +130,13 @@ window.I18N = {
     "hounds.soon": "Videon kommer snart",
     "hounds.video2": "Hounds of Love: andra videon att titta på",
 
-    "gallery.alt1": "Kirsten och Faidon skrattar på picknick i parken",
-    "gallery.alt2":
-      "Kirsten och Faidons förlovningsselfie, med ringen i förgrunden",
-    "gallery.alt3": "Kirsten och Faidon dansar och skrattar på en fest",
-    "gallery.alt5": "Kirsten och Faidon uppklädda på en kvällsfest",
+    "gallery.alt1":
+      "Kirsten och Faidon skrattar tillsammans på gräset i en park",
+    "gallery.alt2": "Kirsten och Faidon står tillsammans på en gata i stan",
+    "gallery.alt3": "Kirsten och Faidon dansar på ett bröllop",
+    "gallery.alt4": "Kirsten och Faidon skrattar på en fest, i svartvitt",
+    "gallery.alt5": "Kirsten och Faidon vid en middag i levande ljus",
+    "gallery.alt6": "Kirsten och Faidon uppklädda på en kvällsfest",
 
     "rsvp.h": "Berätta om ni kan komma",
     "rsvp.p":
@@ -218,10 +218,8 @@ window.I18N = {
       "Όσο κι αν αγαπάμε τα παιδιά σας και θα μας λείψουν, η μέρα θα είναι μόνο για ενήλικες.",
 
     "prog.h": "Η μεγάλη μέρα…",
-
-    "gallery.alt4":
+    "prog.photoAlt":
       "Kirsten και Faidon αγκαλιάζονται έξω από ένα σπίτι με κρεμαστά λουλούδια",
-
     "prog.1.time": "13:00",
     "prog.1.h": "Άφιξη",
     "prog.1.p": "Θα υπάρχουν ποτά και μουσική πριν ξεκινήσει η τελετή.",
@@ -291,11 +289,13 @@ window.I18N = {
     "hounds.soon": "Το βίντεο έρχεται σύντομα",
     "hounds.video2": "Hounds of Love: δεύτερο βίντεο για να δείτε",
 
-    "gallery.alt1": "Kirsten και Faidon γελούν σε ένα πικνίκ στο πάρκο",
-    "gallery.alt2":
-      "Η selfie του αρραβώνα των Kirsten και Faidon, με το δαχτυλίδι σε πρώτο πλάνο",
-    "gallery.alt3": "Kirsten και Faidon χορεύουν και γελούν σε ένα πάρτι",
-    "gallery.alt5": "Kirsten και Faidon ντυμένοι επίσημα σε ένα βραδινό πάρτι",
+    "gallery.alt1": "Kirsten και Faidon γελούν μαζί στο γρασίδι σε ένα πάρκο",
+    "gallery.alt2": "Kirsten και Faidon στέκονται μαζί σε έναν δρόμο της πόλης",
+    "gallery.alt3": "Kirsten και Faidon χορεύουν σε έναν γάμο",
+    "gallery.alt4":
+      "Kirsten και Faidon γελούν σε ένα πάρτι, σε ασπρόμαυρη φωτογραφία",
+    "gallery.alt5": "Kirsten και Faidon σε ένα δείπνο με κεριά",
+    "gallery.alt6": "Kirsten και Faidon ντυμένοι επίσημα σε ένα βραδινό πάρτι",
 
     "rsvp.h": "Πείτε μας αν θα έρθετε",
     "rsvp.p":
@@ -376,10 +376,8 @@ window.I18N = {
       "Para quienes tienen hijos: aunque los queremos mucho y los vamos a extrañar, el día será solo para adultos.",
 
     "prog.h": "El gran día…",
-
-    "gallery.alt4":
+    "prog.photoAlt":
       "Kirsten y Faidon abrazados frente a una casa con flores colgantes",
-
     "prog.1.time": "1:00 p. m.",
     "prog.1.h": "Llegada",
     "prog.1.p": "Habrá bebidas y música antes de que empiece la ceremonia.",
@@ -450,11 +448,13 @@ window.I18N = {
     "hounds.soon": "El video estará disponible pronto",
     "hounds.video2": "Hounds of Love: segundo video para ver",
 
-    "gallery.alt1": "Kirsten y Faidon riéndose en un pícnic en el parque",
-    "gallery.alt2":
-      "Selfi de compromiso de Kirsten y Faidon, con el anillo en primer plano",
-    "gallery.alt3": "Kirsten y Faidon bailando y riéndose en una fiesta",
-    "gallery.alt5": "Kirsten y Faidon arreglados para una fiesta de noche",
+    "gallery.alt1": "Kirsten y Faidon riéndose juntos en el pasto de un parque",
+    "gallery.alt2": "Kirsten y Faidon juntos en una calle de la ciudad",
+    "gallery.alt3": "Kirsten y Faidon bailando en una boda",
+    "gallery.alt4":
+      "Kirsten y Faidon riéndose en una fiesta, en blanco y negro",
+    "gallery.alt5": "Kirsten y Faidon en una cena a la luz de las velas",
+    "gallery.alt6": "Kirsten y Faidon arreglados para una fiesta de noche",
 
     "rsvp.h": "Cuéntennos si pueden venir",
     "rsvp.p":

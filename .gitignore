@@ -9,3 +9,9 @@ images/E&C_wedding_day_7242.JPEG
 images/IMG_2589.JPG
 images/IMG_7711.jpg
 images/IMG_8450.jpg
+
+# Original photos for the gallery: only the WebP copies are published
+images/gallery/*.jpg
+images/gallery/*.jpeg
+images/gallery/*.JPG
+images/gallery/*.JPEG
