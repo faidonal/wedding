@@ -30,7 +30,7 @@ window.I18N = {
 
     "hero.eyebrow": "Hej, vi ska gifta oss",
     "hero.date": "Lördag 29 maj 2027",
-    "hero.rsvp": "OSA senast 1 februari 2027",
+    "hero.rsvp": "OSA senast 1 mars 2027",
     "hero.details": "Se detaljerna",
 
     "overview.dateLabel": "Datum",
@@ -50,20 +50,22 @@ window.I18N = {
     "details.acc.h": "Boende",
     "details.acc.p1":
       "Vi ligger nära Stansted Airport, så det finns gott om hotell och korttidsboenden i området. Boka gärna i god tid, eftersom det är långhelg i Storbritannien.",
-    "details.acc.p2":
-      "Det går också att tälta på plats – skriv i OSA-formuläret om ni vill ha en tältplats, så ordnar vi det.",
     "details.acc.p3":
       "Vi ligger också 30 minuter med tåg från centrala London, om ni hellre vill bo där. Se ”Så tar ni er hit” för mer information.",
     "details.gifts.h": "Gåvor",
     "details.gifts.p":
       "Det låter som en klyscha, men det är sant: att ni kommer är den enda gåva vi behöver, så inga presenter, tack!",
-    "details.kids.h": "Barn och respektive",
+    "details.kids.h": "Respektive och barn",
     "details.kids.p1":
       "Vi firar med nära vänner och familj, så inbjudningarna är personliga och gäller bara dem som står på dem.",
     "details.kids.p2":
       "Vi älskar era barn och kommer att sakna dem, men dagen är bara för vuxna.",
 
     "prog.h": "Själva dagen …",
+
+    "gallery.alt4":
+      "Kirsten och Faidon kramas utanför ett hus med hängande blommor",
+
     "prog.1.time": "13.00",
     "prog.1.h": "Ankomst",
     "prog.1.p": "Det blir dryck och musik innan vigseln börjar.",
@@ -96,40 +98,32 @@ window.I18N = {
     "travel.maps": "Öppna i Google Maps",
     "travel.train.h": "Med tåg",
     "travel.train.p1":
-      "Närmaste station är Bishop's Stortford, med regelbundna tåg från London Liverpool Street. Därifrån kostar en taxi runt 10 pund.",
-    "travel.train.p2":
-      "Skriv er ankomsttid i OSA-formuläret, så gör vi vårt bästa för att samordna skjuts från stationen.",
+      "Närmaste station är Bishop's Stortford, med regelbundna tåg från London Liverpool Street. Därifrån kan ni ta en taxi till Hatters Farm – CM22 6NP.",
+    "travel.train.p2": "Här hittar ni tider för ankomst och sista tåget:",
     "travel.timetables": "Tidtabeller",
     "travel.taxis.h": "Med taxi",
     "travel.taxis.p1": "Boka er taxi hem i god tid!",
     "travel.taxis.p2": "Taxibolag vi rekommenderar:",
 
-    "faq.kicker": "Bra att veta",
-    "faq.h": "Vanliga frågor",
+    "faq.h": "Detaljer",
     "faq.1.q": "Vilken tid ska jag komma?",
-    "faq.1.a":
-      "Kom från 15.30 och var på plats senast 15.50 – vigseln börjar prick 16.00.",
-    "faq.2.q": "Är platsen tillgänglig?",
-    "faq.2.a":
-      "Ja – ladan och fruktträdgården saknar trappsteg, och det finns parkering för rörelsehindrade nära entrén. Säg till om ni behöver något särskilt.",
+    "faq.1.a": "Kom senast kl. 13.00 till välkomstdrinken.",
     "faq.3.q": "Får jag ta med en respektive?",
     "faq.3.a":
-      "Om en respektive ingår står det på er inbjudan och i OSA-formuläret.",
+      "Vi vill hålla dagen intim, så inbjudningarna är personliga och gäller bara dem som står på dem.",
     "faq.4.q": "Hur gör jag med specialkost?",
     "faq.4.a":
-      "Det finns ett fält för det i OSA-formuläret – berätta bara, så ser vi till att köket vet.",
+      "Det finns ett fält för det i OSA-formuläret – berätta bara, så ser vi till att det ordnas.",
     "faq.5.q": "Finns det parkering på plats?",
-    "faq.5.a":
-      "Ja, det finns gratis parkering på norra fältet, en kort promenad från ladan.",
+    "faq.5.a": "Ja, det finns parkering, och det är skyltat från huvudgrinden.",
     "faq.6.q": "Vad händer om det regnar?",
     "faq.6.a":
-      "Om det regnar flyttar vigseln in i ladan – oavsett väder är vi gifta senast 16.30.",
+      "Vädret i Storbritannien är oförutsägbart, så kolla gärna väderprognosen dagarna innan. Vi har planer för alla sorters väder, och lite dåligt väder får inte förstöra det roliga.",
     "faq.7.q": "Får jag fotografera under vigseln?",
     "faq.7.a":
-      "Vi vill gärna att ni är närvarande snarare än bakom en skärm – vi har en fotograf, och mobilerna får komma fram från minglet och framåt.",
+      "Vi har en fotograf och vill gärna att ni är närvarande och inte bakom en skärm, så inga mobiler eller bilder förrän på kvällen, tack.",
     "faq.8.q": "När ska jag svara senast?",
-    "faq.8.a":
-      "Svara senast 1 april 2027 via formuläret nedan, så att vi kan planera mat och placering.",
+    "faq.8.a": "Svara senast 1 mars 2027 via formuläret längst ner.",
 
     "hounds.kicker": "Hounds of Love",
     "hounds.h": "Titta innan ni kommer",
@@ -142,25 +136,24 @@ window.I18N = {
     "gallery.alt2":
       "Kirsten och Faidons förlovningsselfie, med ringen i förgrunden",
     "gallery.alt3": "Kirsten och Faidon dansar och skrattar på en fest",
-    "gallery.alt4":
-      "Kirsten och Faidon kramas utanför ett hus med hängande blommor",
     "gallery.alt5": "Kirsten och Faidon uppklädda på en kvällsfest",
 
-    "rsvp.kicker": "Nästan framme",
     "rsvp.h": "Berätta om ni kan komma",
     "rsvp.p":
       "Vi längtar efter att fira med er. Svara senast datumet nedan, så att vi kan planera mat och placering.",
-    "rsvp.deadline": "Sista svarsdag: 1 februari 2027",
+    "rsvp.deadline": "Sista svarsdag: 1 mars 2027",
 
-    "form.names": "Era namn",
-    "form.namesPh": "t.ex. Anna & Erik",
+    "form.names": "Namn",
+    "form.namesPh": "t.ex. Kirsten McGwoan och Faidon Filipsson",
     "form.attending": "Kommer ni?",
     "form.yes": "Ja!",
     "form.no": "Tyvärr, vi kan inte komma",
+    "form.travel": "Hur tar ni er hit?",
+    "form.car": "Bil",
+    "form.train": "Tåg",
     "form.acc": "Boende",
     "form.accSelect": "Välj ett alternativ",
     "form.acc1": "Ordnar eget boende i närheten",
-    "form.acc2": "Jag kan tälta",
     "form.acc3": "Åker tillbaka till London",
     "form.diet": "Specialkost eller allergier",
     "form.dietPh": "Skriv ”inga” om ni inte har några",
@@ -175,7 +168,7 @@ window.I18N = {
     "form.failed":
       "Ert svar skickades inte. Kontrollera anslutningen och skicka igen.",
 
-    "footer.line": "29 maj 2027 · Hatfield Regis Grange CM22 7JZ, Essex",
+    "footer.line": "29 maj 2027 · Hatters Farm CM22 6NP",
   },
 
   el: {
@@ -192,7 +185,7 @@ window.I18N = {
 
     "hero.eyebrow": "Γεια σας, παντρευόμαστε",
     "hero.date": "Σάββατο 29 Μαΐου 2027",
-    "hero.rsvp": "Απαντήστε έως 1 Φεβρουαρίου 2027",
+    "hero.rsvp": "Απαντήστε έως 1 Μαρτίου 2027",
     "hero.details": "Δείτε τις λεπτομέρειες",
 
     "overview.dateLabel": "Ημερομηνία",
@@ -213,20 +206,22 @@ window.I18N = {
     "details.acc.h": "Διαμονή",
     "details.acc.p1":
       "Είμαστε πολύ κοντά στο αεροδρόμιο Stansted, οπότε στην περιοχή υπάρχουν πολλά ξενοδοχεία και καταλύματα για λίγες μέρες. Σας προτείνουμε να κλείσετε νωρίς, γιατί είναι τριήμερο αργίας στο Ηνωμένο Βασίλειο.",
-    "details.acc.p2":
-      "Υπάρχει και δυνατότητα κατασκήνωσης στον χώρο· πείτε μας στη φόρμα απάντησης αν θέλετε θέση για σκηνή, για να το οργανώσουμε.",
     "details.acc.p3":
       "Είμαστε επίσης 30 λεπτά με το τρένο από το κέντρο του Λονδίνου, αν προτιμάτε να μείνετε εκεί. Δείτε την ενότητα «Πώς θα έρθετε» για περισσότερες πληροφορίες.",
     "details.gifts.h": "Δώρα",
     "details.gifts.p":
       "Ξέρουμε ότι ακούγεται κλισέ, αλλά η παρουσία σας είναι το μόνο δώρο που χρειαζόμαστε, οπότε χωρίς δώρα, παρακαλούμε!",
-    "details.kids.h": "Παιδιά και συνοδοί",
+    "details.kids.h": "Συνοδοί και παιδιά",
     "details.kids.p1":
       "Γιορτάζουμε με στενούς φίλους και οικογένεια, γι’ αυτό οι προσκλήσεις είναι ονομαστικές και ισχύουν μόνο για όσους αναφέρονται σε αυτές.",
     "details.kids.p2":
       "Όσο κι αν αγαπάμε τα παιδιά σας και θα μας λείψουν, η μέρα θα είναι μόνο για ενήλικες.",
 
     "prog.h": "Η μεγάλη μέρα…",
+
+    "gallery.alt4":
+      "Kirsten και Faidon αγκαλιάζονται έξω από ένα σπίτι με κρεμαστά λουλούδια",
+
     "prog.1.time": "13:00",
     "prog.1.h": "Άφιξη",
     "prog.1.p": "Θα υπάρχουν ποτά και μουσική πριν ξεκινήσει η τελετή.",
@@ -260,40 +255,34 @@ window.I18N = {
     "travel.maps": "Άνοιγμα στους Χάρτες Google",
     "travel.train.h": "Με τρένο",
     "travel.train.p1":
-      "Ο πλησιέστερος σταθμός είναι το Bishop's Stortford, με τακτικά τρένα από το London Liverpool Street. Από εκεί, ένα ταξί κοστίζει περίπου 10 λίρες.",
-    "travel.train.p2":
-      "Γράψτε μας την ώρα άφιξής σας στη φόρμα απάντησης και θα κάνουμε ό,τι μπορούμε για να οργανώσουμε μεταφορά από τον σταθμό.",
+      "Ο πλησιέστερος σταθμός είναι το Bishop's Stortford, με τακτικά τρένα από το London Liverpool Street. Από εκεί μπορείτε να πάρετε ταξί για το Hatters Farm – CM22 6NP.",
+    "travel.train.p2": "Δείτε εδώ τις ώρες άφιξης και το τελευταίο τρένο:",
     "travel.timetables": "Δρομολόγια τρένων",
     "travel.taxis.h": "Με ταξί",
     "travel.taxis.p1": "Κλείστε το ταξί της επιστροφής σας πολύ νωρίτερα!",
     "travel.taxis.p2": "Εταιρείες ταξί που προτείνουμε:",
 
-    "faq.kicker": "Καλό να ξέρετε",
-    "faq.h": "Συχνές ερωτήσεις",
+    "faq.h": "Λεπτομέρειες",
     "faq.1.q": "Τι ώρα να έρθω;",
-    "faq.1.a":
-      "Ελάτε από τις 15:30 και καθίστε στις θέσεις σας έως τις 15:50 — η τελετή ξεκινά ακριβώς στις 16:00.",
-    "faq.2.q": "Είναι ο χώρος προσβάσιμος;",
-    "faq.2.a":
-      "Ναι — ο αχυρώνας και ο οπωρώνας δεν έχουν σκαλοπάτια, και υπάρχει θέση στάθμευσης για ΑμεΑ κοντά στην είσοδο. Πείτε μας αν χρειάζεστε κάτι συγκεκριμένο.",
+    "faq.1.a": "Παρακαλούμε ελάτε έως τις 13:00 για το ποτό καλωσορίσματος.",
     "faq.3.q": "Μπορώ να φέρω συνοδό;",
     "faq.3.a":
-      "Αν η πρόσκλησή σας περιλαμβάνει συνοδό, θα αναγράφεται σε αυτήν και στη φόρμα απάντησης.",
+      "Θέλουμε η μέρα να είναι οικεία, γι’ αυτό οι προσκλήσεις είναι ονομαστικές και ισχύουν μόνο για όσους αναφέρονται σε αυτές.",
     "faq.4.q": "Τι γίνεται με διατροφικούς περιορισμούς;",
     "faq.4.a":
-      "Υπάρχει σχετικό πεδίο στη φόρμα απάντησης — απλώς ενημερώστε μας και θα φροντίσουμε να το γνωρίζει η κουζίνα.",
+      "Υπάρχει σχετικό πεδίο στη φόρμα απάντησης — απλώς ενημερώστε μας και θα φροντίσουμε να καλυφθεί.",
     "faq.5.q": "Υπάρχει χώρος στάθμευσης;",
     "faq.5.a":
-      "Ναι, υπάρχει δωρεάν στάθμευση στο βόρειο χωράφι, λίγα βήματα από τον αχυρώνα.",
+      "Ναι, θα υπάρχει χώρος στάθμευσης με σήμανση από την κεντρική πύλη.",
     "faq.6.q": "Τι θα γίνει αν βρέξει;",
     "faq.6.a":
-      "Αν βρέξει, η τελετή θα γίνει μέσα στον αχυρώνα — σε κάθε περίπτωση, στις 16:30 θα είμαστε παντρεμένοι.",
+      "Ο καιρός στο Ηνωμένο Βασίλειο είναι απρόβλεπτος, γι’ αυτό ρίξτε μια ματιά στην πρόγνωση τις προηγούμενες μέρες. Θα έχουμε σχέδια για κάθε καιρό και δεν θα αφήσουμε λίγη κακοκαιρία να μας χαλάσει τη διασκέδαση.",
     "faq.7.q": "Μπορώ να βγάζω φωτογραφίες στην τελετή;",
     "faq.7.a":
-      "Θα θέλαμε να είστε παρόντες κι όχι πίσω από μια οθόνη — θα υπάρχει φωτογράφος, και τα κινητά μπορούν να βγουν από τη δεξίωση και μετά.",
+      "Θα υπάρχει φωτογράφος και θα θέλαμε να είστε παρόντες κι όχι πίσω από μια οθόνη, γι’ αυτό παρακαλούμε χωρίς κινητά και φωτογραφίες μέχρι το βράδυ.",
     "faq.8.q": "Έως πότε πρέπει να απαντήσω;",
     "faq.8.a":
-      "Παρακαλούμε απαντήστε έως την 1η Απριλίου 2027 μέσω της παρακάτω φόρμας, για να οριστικοποιήσουμε το φαγητό και τις θέσεις.",
+      "Παρακαλούμε απαντήστε έως την 1η Μαρτίου 2027 μέσω της φόρμας στο κάτω μέρος της σελίδας.",
 
     "hounds.kicker": "Hounds of Love",
     "hounds.h": "Δείτε τα πριν έρθετε",
@@ -306,25 +295,24 @@ window.I18N = {
     "gallery.alt2":
       "Η selfie του αρραβώνα των Kirsten και Faidon, με το δαχτυλίδι σε πρώτο πλάνο",
     "gallery.alt3": "Kirsten και Faidon χορεύουν και γελούν σε ένα πάρτι",
-    "gallery.alt4":
-      "Kirsten και Faidon αγκαλιάζονται έξω από ένα σπίτι με κρεμαστά λουλούδια",
     "gallery.alt5": "Kirsten και Faidon ντυμένοι επίσημα σε ένα βραδινό πάρτι",
 
-    "rsvp.kicker": "Σχεδόν φτάσαμε",
     "rsvp.h": "Πείτε μας αν θα έρθετε",
     "rsvp.p":
       "Ανυπομονούμε να γιορτάσουμε μαζί σας. Παρακαλούμε απαντήστε έως την παρακάτω ημερομηνία, για να οριστικοποιήσουμε το φαγητό και τις θέσεις.",
-    "rsvp.deadline": "Προθεσμία απάντησης: 1 Φεβρουαρίου 2027",
+    "rsvp.deadline": "Προθεσμία απάντησης: 1 Μαρτίου 2027",
 
-    "form.names": "Τα ονόματά σας",
-    "form.namesPh": "π.χ. Μαρία & Νίκος",
+    "form.names": "Όνομα/ονόματα",
+    "form.namesPh": "π.χ. Kirsten McGwoan και Faidon Filipsson",
     "form.attending": "Θα έρθετε;",
     "form.yes": "Ναι!",
     "form.no": "Δυστυχώς δεν μπορούμε",
+    "form.travel": "Πώς θα έρθετε;",
+    "form.car": "Με αυτοκίνητο",
+    "form.train": "Με τρένο",
     "form.acc": "Διαμονή",
     "form.accSelect": "Επιλέξτε",
     "form.acc1": "Θα κανονίσουμε δική μας διαμονή κοντά",
-    "form.acc2": "Μπορώ να κατασκηνώσω",
     "form.acc3": "Θα επιστρέψουμε στο Λονδίνο",
     "form.diet": "Διατροφικοί περιορισμοί",
     "form.dietPh": "Γράψτε «κανένας» αν δεν υπάρχουν",
@@ -338,7 +326,7 @@ window.I18N = {
     "form.failed":
       "Η απάντησή σας δεν στάλθηκε. Ελέγξτε τη σύνδεσή σας και στείλτε ξανά.",
 
-    "footer.line": "29 Μαΐου 2027 · Hatfield Regis Grange CM22 7JZ, Essex",
+    "footer.line": "29 Μαΐου 2027 · Hatters Farm CM22 6NP",
   },
 
   es: {
@@ -355,7 +343,7 @@ window.I18N = {
 
     "hero.eyebrow": "Hola, ¡nos vamos a casar!",
     "hero.date": "Sábado 29 de mayo de 2027",
-    "hero.rsvp": "Confirmen antes del 1 de febrero de 2027",
+    "hero.rsvp": "Confirmen antes del 1 de marzo de 2027",
     "hero.details": "Ver los detalles",
 
     "overview.dateLabel": "Fecha",
@@ -376,20 +364,22 @@ window.I18N = {
     "details.acc.h": "Hospedaje",
     "details.acc.p1":
       "Estamos muy cerca del aeropuerto de Stansted, así que hay muchos hoteles y rentas por días en la zona. Les recomendamos reservar con tiempo, porque es fin de semana largo en el Reino Unido.",
-    "details.acc.p2":
-      "También se puede acampar en el lugar; avísennos en su confirmación si quieren un espacio para su casa de campaña y lo organizamos.",
     "details.acc.p3":
       "También estamos a 30 minutos en tren del centro de Londres, por si prefieren hospedarse allá. Consulten “Cómo llegar” para más información.",
     "details.gifts.h": "Regalos",
     "details.gifts.p":
       "Sí, suena a cliché, pero su presencia es el único regalo que necesitamos, así que ¡por favor, nada de regalos!",
-    "details.kids.h": "Niños y acompañantes",
+    "details.kids.h": "Acompañantes y niños",
     "details.kids.p1":
       "Vamos a celebrar con amigos cercanos y familia, así que las invitaciones son nominales y solo están invitadas las personas que aparecen en ellas.",
     "details.kids.p2":
       "Para quienes tienen hijos: aunque los queremos mucho y los vamos a extrañar, el día será solo para adultos.",
 
     "prog.h": "El gran día…",
+
+    "gallery.alt4":
+      "Kirsten y Faidon abrazados frente a una casa con flores colgantes",
+
     "prog.1.time": "1:00 p. m.",
     "prog.1.h": "Llegada",
     "prog.1.p": "Habrá bebidas y música antes de que empiece la ceremonia.",
@@ -422,40 +412,36 @@ window.I18N = {
     "travel.maps": "Abrir en Google Maps",
     "travel.train.h": "En tren",
     "travel.train.p1":
-      "La estación más cercana es Bishop's Stortford, con trenes frecuentes desde London Liverpool Street. De ahí, un taxi cuesta unas 10 libras.",
+      "La estación más cercana es Bishop's Stortford, con trenes frecuentes desde London Liverpool Street. De ahí pueden tomar un taxi a Hatters Farm, CM22 6NP.",
     "travel.train.p2":
-      "Indíquennos su hora de llegada en el formulario de confirmación y haremos lo posible por coordinar aventones desde la estación.",
+      "Aquí encontrarán los horarios de llegada y del último tren:",
     "travel.timetables": "Horarios de trenes",
     "travel.taxis.h": "En taxi",
     "travel.taxis.p1": "¡Reserven su taxi de regreso con mucha anticipación!",
     "travel.taxis.p2": "Compañías de taxis recomendadas:",
 
-    "faq.kicker": "Para que lo sepan",
-    "faq.h": "Preguntas frecuentes",
+    "faq.h": "Detalles",
     "faq.1.q": "¿A qué hora debo llegar?",
     "faq.1.a":
-      "Lleguen a partir de las 3:30 p. m. y tomen asiento a más tardar a las 3:50 p. m.; la ceremonia empieza puntualmente a las 4:00 p. m.",
-    "faq.2.q": "¿El lugar es accesible?",
-    "faq.2.a":
-      "Sí, el granero y el huerto no tienen escalones, y hay estacionamiento accesible cerca de la entrada. Avísennos si necesitan algo en particular.",
+      "Por favor lleguen a más tardar a la 1:00 p. m. para el brindis de bienvenida.",
     "faq.3.q": "¿Puedo llevar acompañante?",
     "faq.3.a":
-      "Si se incluye un acompañante, lo dirán su invitación y el formulario de confirmación.",
+      "Queremos que el día sea íntimo, así que las invitaciones son nominales y solo están invitadas las personas que aparecen en ellas.",
     "faq.4.q": "¿Y si tengo restricciones alimentarias?",
     "faq.4.a":
-      "Hay un espacio para eso en el formulario de confirmación; solo avísennos y nos aseguraremos de que la cocina lo sepa.",
+      "Hay un espacio para eso en el formulario de confirmación; solo avísennos y nos aseguraremos de tenerlo en cuenta.",
     "faq.5.q": "¿Hay estacionamiento en el lugar?",
     "faq.5.a":
-      "Sí, hay estacionamiento gratuito en el campo norte, a unos pasos del granero.",
+      "Sí, habrá estacionamiento, señalizado desde la entrada principal.",
     "faq.6.q": "¿Qué pasa si llueve?",
     "faq.6.a":
-      "Si llueve, la ceremonia se pasa al granero; de cualquier forma, a las 4:30 p. m. ya estaremos casados.",
+      "El clima en el Reino Unido es impredecible, así que revisen el pronóstico los días anteriores. Tendremos planes para cualquier clima y no dejaremos que un poco de mal tiempo arruine la diversión.",
     "faq.7.q": "¿Puedo tomar fotos durante la ceremonia?",
     "faq.7.a":
-      "Nos encantaría que estén presentes y no detrás de una pantalla: tendremos fotógrafo, y los celulares pueden salir a partir de la recepción.",
+      "Tendremos fotógrafo y nos encantaría que estén presentes y no detrás de una pantalla, así que por favor nada de celulares ni fotos hasta la noche.",
     "faq.8.q": "¿Cuándo es la fecha límite para confirmar?",
     "faq.8.a":
-      "Por favor confirmen antes del 1 de abril de 2027 con el formulario de abajo, para que podamos cerrar el menú y la distribución de mesas.",
+      "Por favor confirmen antes del 1 de marzo de 2027 con el formulario al final de la página.",
 
     "hounds.kicker": "Hounds of Love",
     "hounds.h": "Por favor, véanlos antes de venir",
@@ -468,25 +454,24 @@ window.I18N = {
     "gallery.alt2":
       "Selfi de compromiso de Kirsten y Faidon, con el anillo en primer plano",
     "gallery.alt3": "Kirsten y Faidon bailando y riéndose en una fiesta",
-    "gallery.alt4":
-      "Kirsten y Faidon abrazados frente a una casa con flores colgantes",
     "gallery.alt5": "Kirsten y Faidon arreglados para una fiesta de noche",
 
-    "rsvp.kicker": "Ya casi",
     "rsvp.h": "Cuéntennos si pueden venir",
     "rsvp.p":
       "Nos morimos de ganas de celebrar con ustedes. Por favor respondan antes de la fecha de abajo para que podamos cerrar el menú y la distribución de mesas.",
-    "rsvp.deadline": "Fecha límite para confirmar: 1 de febrero de 2027",
+    "rsvp.deadline": "Fecha límite para confirmar: 1 de marzo de 2027",
 
-    "form.names": "Sus nombres",
-    "form.namesPh": "p. ej., Ana y Luis",
+    "form.names": "Nombre(s)",
+    "form.namesPh": "p. ej., Kirsten McGwoan y Faidon Filipsson",
     "form.attending": "¿Asistirán?",
     "form.yes": "¡Sí!",
     "form.no": "Lo sentimos, no podremos ir",
+    "form.travel": "¿Cómo van a llegar?",
+    "form.car": "En auto",
+    "form.train": "En tren",
     "form.acc": "Hospedaje",
     "form.accSelect": "Elijan una opción",
     "form.acc1": "Nos hospedaremos cerca por nuestra cuenta",
-    "form.acc2": "Puedo acampar",
     "form.acc3": "Regreso a Londres",
     "form.diet": "Restricciones alimentarias",
     "form.dietPh": "Escriban “ninguna” si no tienen",
@@ -501,6 +486,6 @@ window.I18N = {
     "form.failed":
       "Su confirmación no se envió. Revisen su conexión y vuelvan a enviarla.",
 
-    "footer.line": "29 de mayo de 2027 · Hatfield Regis Grange CM22 7JZ, Essex",
+    "footer.line": "29 de mayo de 2027 · Hatters Farm CM22 6NP",
   },
 };
