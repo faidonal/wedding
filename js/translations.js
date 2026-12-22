@@ -54,7 +54,7 @@ window.I18N = {
       "Vi ligger också 30 minuter med tåg från centrala London, om ni hellre vill bo där. Se ”Så tar ni er hit” för mer information.",
     "details.gifts.h": "Gåvor",
     "details.gifts.p":
-      "Det låter som en klyscha, men det är sant: att ni kommer är den enda gåva vi behöver, så inga presenter, tack!",
+      "Det låter som en klyscha, men det är sant: att ni kommer är den enda gåva vi behöver, så inga presenter behöver ni tänka på!",
     "details.kids.h": "Respektive och barn",
     "details.kids.p1":
       "Vi firar med nära vänner och familj, så inbjudningarna är personliga och gäller bara dem som står på dem.",
@@ -119,7 +119,7 @@ window.I18N = {
       "Vädret i Storbritannien är oförutsägbart, så kolla gärna väderprognosen dagarna innan. Vi har planer för alla sorters väder, och lite dåligt väder får inte förstöra det roliga.",
     "faq.7.q": "Får jag fotografera under vigseln?",
     "faq.7.a":
-      "Vi har en fotograf och vill gärna att ni är närvarande och inte bakom en skärm, så inga mobiler eller bilder förrän på kvällen, tack.",
+      "Vi har en fotograf och vill gärna att ni är närvarande och inte bakom en skärm, så inga mobiler eller bilder förrän på kvällen är ni snälla.",
     "faq.9.q": "Får man hålla tal?",
     "faq.9.a":
       "Det är svensk tradition att vem som helst får hålla tal. Om ni vill det, ange det i OSA-formuläret så sätter vi er i kontakt med vår toastmaster.",
