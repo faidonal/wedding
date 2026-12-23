@@ -26,8 +26,10 @@
   // Remember each element's English so switching back needs no second copy
   var originalText = new Map();
   var originalAttr = new Map();
+  var originalByKey = {}; // the same English, looked up by key in t()
   document.querySelectorAll("[data-i18n]").forEach(function (el) {
     originalText.set(el, el.textContent);
+    originalByKey[el.getAttribute("data-i18n")] = el.textContent.trim();
   });
   document.querySelectorAll("[data-i18n-attr]").forEach(function (el) {
     var attrs = {};
@@ -41,7 +43,7 @@
   function t(key) {
     var table = dict[lang] || {};
     if (key in table) return table[key];
-    return (dict.en && dict.en[key]) || key;
+    return (dict.en && dict.en[key]) || originalByKey[key] || key;
   }
 
   function applyLang(next) {
